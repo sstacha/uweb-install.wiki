@@ -44,13 +44,6 @@ pyenv virtualenv 3.6.2 uweb
 
 Ubuntu Server INSTALL DEPENDENCIES (TO BE RUN ONCE) 
 --------
-INSTALL PRODUCTION (ASSUMING UBUNTU SERVER)
---------
-Even personal websites should have a staging or development installation (usually your laptop for new development work) and a production installation (usually an always on machine or hosted server).  I am not going to cover why we want to do this here.  I will put together a video or wiki page to explain that later.  This will only be the steps to get a production server installed and configured.  
-
-In production, is is a good practice to set up a user for this purpose and log in or sudo as them to do everything instead of doing it as yourself.  This way if you (the administrator) leave you don't have to change much except add the new user and modify the sudoers file.  Scripts and such are written expecting a uweb user and www-data group.
-If you choose to use your own user and group instead just modify the scripts after you copy them.
-
 To set up the user and group on the server:
 ``` ShellSession
 # set up our required users and groups we need
