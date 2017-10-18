@@ -33,8 +33,23 @@ cd scripts
 # make sure you are in the scripts directory
 ./install-examples.sh
 ```
-NOTE: if anything goes wrong you can look at the steps the scripts were running or follow the [[Manual Install Instructions|Manual Install Instructions]]
+NOTE: if anything goes wrong you can look at the steps the scripts were running or follow the [[Manual Install Instructions|Manual Install Instructions]] (May be out of date)
 
+## Set up and configure your website code base
+NOTE: if you already restored previously you obviously don't need to do any of this
+``` ShellSession
+NOTE: For this to work you can not create any files (readme or license); make sure it is a blank repo!
+NOTE: recommend naming project website for ease of sync later
+1) Create the remote repository, and get the URL such as git://github.com/youruser/somename.git
+(from website directory) 1b - 1c are optional
+1b) rm -rf .git (if you have anything)
+1c) echo "# website" >> README.md
+2) git init
+3) git add .
+4) git commit -m 'initial commit comment'
+5) git remote add origin [URL From Step 1]
+6) git push -u origin master
+```
 
 A uweb production installation is very simialar with a few additional steps.
 * Installing pre-requisite programs if needed
