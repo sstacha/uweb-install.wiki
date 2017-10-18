@@ -1,3 +1,5 @@
+These instructions are intended to be use to set up various development tools after a successful [[uWeb Installation|Easy Install Instructions]]
+
 INTEGRATION WITH GITHUB Desktop
 ---------------------------------
 GitHub Desktop is a great tool for reviewing and diffing files before committing and pushing changes.  It is relatively straightforward except you have to remember that when you click the plus be sure to change the default setting of clone to add.  Pick the website direcotry and you are good to go.
