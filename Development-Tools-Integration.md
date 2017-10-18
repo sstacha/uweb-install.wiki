@@ -4,7 +4,7 @@ INTEGRATION WITH GITHUB Desktop
 ---------------------------------
 GitHub Desktop is a great tool for reviewing and diffing files before committing and pushing changes.  It is relatively straightforward except you have to remember that when you click the plus be sure to change the default setting of clone to add.  Pick the website direcotry and you are good to go.
 
-INTEGRATION WITH IDE
+INTEGRATION WITH PyCharm IDE
 ----------------------
 These instructions are for linking your new website project to pycharm.  JetBrains has several great products and I highly recommend them.  The general concepts though should be the same for most tools.
 todo: get some help to create wiki pages for these types of instructions per tool; could also use other os's for above too
