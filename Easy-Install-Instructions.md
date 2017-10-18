@@ -38,7 +38,8 @@ NOTE: if anything goes wrong you can look at the steps the scripts were running 
 ## Set up and configure your website code base
 NOTE: if you already restored previously you obviously don't need to do any of this
 ``` ShellSession
-NOTE: For this to work you can not create any files (readme or license); make sure it is a blank repo!
+NOTE: For this to work you can not create any files (readme or license); 
+       make sure it is a blank repo!
 NOTE: recommend naming project website for ease of sync later
 1) Create the remote repository, and get the URL such as git://github.com/youruser/somename.git
 (from website directory) 1b - 1c are optional
