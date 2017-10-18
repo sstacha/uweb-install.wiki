@@ -7,7 +7,7 @@ A uweb development installation can be broken down into 3 basic parts.
 
 ## Prerequisite Installation and Configuration
 * install pyenv and pyenv-virtualenv
-* configure python 3.x and create a pyenv virtual directory called uweb
+* use pyenv to install python 3.x and create a pyenv virtual directory called uweb
 
 [[Prerequisite Steps|Prerequisite Detailed Steps]]: My Documented Steps used for OSX and Ubuntu if you find it helpful
 
