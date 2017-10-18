@@ -1,1 +1,1 @@
-This is the project for installing the uweb application. It is recommended to start with the Easy Install Instructions.  For instruction on how to get started building your site pages once it is installed, please see the [uWeb tutorials](http://www.google.com/).
+This is the project for installing the uweb application. It is recommended to start with the [[Easy Install Instructions|Easy Install Instructions]].  For instruction on how to get started building your site pages once it is installed, please see the [uWeb tutorials](http://www.google.com/).
