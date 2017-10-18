@@ -33,7 +33,7 @@ cd scripts
 # make sure you are in the scripts directory
 ./install-examples.sh
 ```
-NOTE: if anything goes wrong you can look at the steps the scripts were running or follow the Manual Install Instructions
+NOTE: if anything goes wrong you can look at the steps the scripts were running or follow the [[Manual Install Instructions|Manual Install Instructions]]
 
 
 A uweb production installation is very simialar with a few additional steps.
@@ -44,6 +44,6 @@ A uweb production installation is very simialar with a few additional steps.
 * installing a wsgi passthrough
 * hardending with a few configurations and extra django commands
 
-Production Install Steps: My Documented Steps used for Ubuntu Server if you find it helpful
+[[Production Install Steps|Production Ubuntu Server Detailed Steps]]: My Documented Steps used for Ubuntu Server if you find it helpful
 
 It is important to note that 90% of this follows a normal django installation.  If all else fails you can simply follow those instructions and then copy the uweb files in place manually.  Also, if anyone would like to provide markdown for installation steps for other OS's I would be happy to link them.
