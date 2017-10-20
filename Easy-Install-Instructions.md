@@ -33,6 +33,11 @@ cd scripts
 # make sure you are in the scripts directory
 ./install-examples.sh
 ```
+``` ShellSession
+# change to our website django project directory for the rest
+cd ../website
+```
+
 NOTE: if anything goes wrong you can look at the steps the scripts were running or follow the [[Manual Install Instructions|Manual Install Instructions]] (May be out of date)
 
 ## Set up and configure your website code base
