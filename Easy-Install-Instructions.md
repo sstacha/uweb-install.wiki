@@ -36,6 +36,8 @@ cd scripts
 ``` ShellSession
 # change to our website django project directory for the rest
 cd ../website
+./manage.py secret_key set
+./manage.py createsuperuser
 ```
 
 NOTE: if anything goes wrong you can look at the steps the scripts were running or follow the [[Manual Install Instructions|Manual Install Instructions]] (May be out of date)
